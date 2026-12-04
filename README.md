@@ -5,11 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/saishreyas301205/Leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/saishreyas301205/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/saishreyas301205/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/saishreyas301205/Leetcode/tree/master/0242-valid-anagram) |
+| [3884-first-matching-character-from-both-ends](https://github.com/saishreyas301205/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
