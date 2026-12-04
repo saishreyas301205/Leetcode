@@ -1,14 +1,19 @@
 class Solution {
 public:
     int firstMatchingIndex(string s) {
-        int n=s.size();
-        for(int i=0;i<n;i++){
+        int left = 0;
+        int right = s.size() - 1;
 
-            if(s[i] == s[n - i - 1])
-            return i;
+        while (left <= right) {
 
+            if (s[left] == s[right]) {
+                return left;
+            }
+
+            left++;
+            right--;
         }
-     return -1;
-        
+
+        return -1;
     }
 };
