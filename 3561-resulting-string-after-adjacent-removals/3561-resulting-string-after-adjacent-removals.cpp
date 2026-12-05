@@ -1,13 +1,16 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string st;
-        for (char ch : s) {
-            if (!st.empty() && (abs(ch - st.back()) == 1 || abs(ch - st.back()) == 25))
-                st.pop_back();
-            else
-                st.push_back(ch);
+        int i = 0;
+        while (i + 1 < s.size()) {
+            int d = abs(s[i] - s[i + 1]);
+            if (d == 1 || d == 25) {
+                s.erase(i, 2);      
+                if (i > 0) i--;     
+            } else {
+                i++;
+            }
         }
-        return st;
+        return s;
     }
 };
