@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/saishreyas301205/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/saishreyas301205/Leetcode/tree/master/0242-valid-anagram) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/saishreyas301205/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/saishreyas301205/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
@@ -24,4 +25,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/saishreyas301205/Leetcode/tree/master/0176-second-highest-salary) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/saishreyas301205/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/saishreyas301205/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
