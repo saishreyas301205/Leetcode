@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/saishreyas301205/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/saishreyas301205/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/saishreyas301205/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -33,4 +34,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/saishreyas301205/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Array
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/saishreyas301205/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
