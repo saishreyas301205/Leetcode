@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/saishreyas301205/Leetcode/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/saishreyas301205/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/saishreyas301205/Leetcode/tree/master/0242-valid-anagram) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/saishreyas301205/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/saishreyas301205/Leetcode/tree/master/0020-valid-parentheses) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/saishreyas301205/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -52,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/saishreyas301205/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/saishreyas301205/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
